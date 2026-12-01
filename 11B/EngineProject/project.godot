@@ -1,0 +1,14 @@
+config_version=5
+
+[application]
+config/name="Relay Outpost"
+run/main_scene="res://Outpost.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+
+[display]
+window/size/viewport_width=800
+window/size/viewport_height=480
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
