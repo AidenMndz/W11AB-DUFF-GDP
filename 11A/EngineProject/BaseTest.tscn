@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://Stage.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://MyMarker.tscn" id="2"]
+
+[node name="BaseTest" type="Node3D"]
+
+[node name="Stage" parent="." instance=ExtResource("1")]
+
+[node name="MyMarker" parent="." instance=ExtResource("2")]
+
+[editable path="MyMarker"]

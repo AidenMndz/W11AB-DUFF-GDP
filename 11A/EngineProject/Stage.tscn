@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3]
+
+[sub_resource type="StandardMaterial3D" id="Material_floor"]
+albedo_color = Color(0.22, 0.26, 0.32, 1)
+
+[sub_resource type="PlaneMesh" id="Plane_floor"]
+material = SubResource("Material_floor")
+size = Vector2(26, 12)
+
+[node name="Stage" type="Node3D"]
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.76, 0)
+mesh = SubResource("Plane_floor")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(2, 4, 14)
+rotation_degrees = Vector3(-16, 0, 0)
+current = true
+fov = 55.0
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-55, -35, 0)
+shadow_enabled = true
+
+[node name="FillLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-35, 120, 0)
+light_energy = 0.45

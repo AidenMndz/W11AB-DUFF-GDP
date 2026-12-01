@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://Stage.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://MyMarker.tscn" id="2"]
+
+[node name="EngineTransfer11A" type="Node3D"]
+
+[node name="Stage" parent="." instance=ExtResource("1")]
+
+[node name="MyMarker" parent="." instance=ExtResource("2")]
+
+[node name="MyMarkerFast" parent="." instance=ExtResource("2")]
+position = Vector3(-2, 0, 2)
+
+[node name="Move" parent="MyMarkerFast" index="1"]
+speed = 2.0
+
+[editable path="MyMarkerFast"]
